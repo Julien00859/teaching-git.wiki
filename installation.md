@@ -1,4 +1,4 @@
-# Comment installer git sur Windows/MacOS/Li
+# Comment installer git sur Windows/MacOS/Linux
 
 Ce guide donne les étapes pour installer git sur chacun des trois principaux
 systèmes d'exploitation pour bureau. Ce guide explique ensuite comment changer
