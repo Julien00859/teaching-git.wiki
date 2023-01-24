@@ -21,7 +21,7 @@ le plus souvent. Utilisez un nom d'utilisateur qui vous correspond et gardez en
 tête que vous utiliserez encore ce compte github longtemps après la fin de vos
 études. En conséquence, svp, *n'utilisez pas votre identifiant ephec HE20xxxx*.
 
-![sign-up](resources/install-github/02-signup.png)
+![sign-up](resources/install-github/02-sign-up.png)
 
 Lorsque vous aurez appuyé sur le bouton *Create account*, github ouvrira une
 nouvelle page pour vous demander de *personnaliser* votre expérience. Il s'agit
@@ -29,7 +29,7 @@ de vous attirer vers des projets avancés développés par github qui sont en
 général payant et que nous n'utiliserons pas dans le cadre de ce cours. Vous
 pouvez simplement passer cette étape de "personnalisation".
 
-![welcome](resources/install-github/03-welcomes.png)
+![welcome](resources/install-github/03-welcome.png)
 
 Une fois votre compte créé, vous arrivez sur la page d'accueil, vous pouvez
 prendre un moment et vous balader sur github (par exemple au moyen du bouton
