@@ -34,24 +34,31 @@ aux téléchargements pour windows et téléchargez la plus récente version 64-
 
 ![git-scm-download](resources/install-windows/git-scm-download.png)
 
-Vous pouvez lancez l'installateur, la première étape est simplement l'affichage
-de la licence de Git. Il s'agit de la licence GNU GPL v2, la même sous laquelle
-Linux est distribué. En bref, vous avez le droit de l'utiliser aussi à des fins
-privés ou commerciales. Vous avez le droit d'accéder au code source et à le
-modifier mais si vous décidez de distribuer ces modifications, vous devrez le
-faire sous licence GNU GPL v2, c'est à dire vous devrez rendre vos
-contributions open-source à votre tour.
+---
+
+La **1e étape** est simplement l'affichage de la licence de Git. Il s'agit de
+la licence GNU GPL v2, la même sous laquelle Linux est distribué. En bref,
+vous avez le droit de l'utiliser aussi à des fins privés ou commerciales. Vous
+avez le droit d'accéder au code source et à le modifier mais si vous décidez
+de distribuer ces modifications, vous devrez le faire sous licence GNU GPL v2,
+c'est à dire vous devrez rendre vos contributions open-source à votre tour.
 
 ![licence](resources/install-windows/setup-01-licence.png)
 
-La 2e étape vous demande le dossier où vous voulez installer git. git ne
+---
+
+La **2e étape** vous demande le dossier où vous voulez installer git. git ne
 demande pas beaucoup d'espace disque et est rapide à charger. Vous pouvez l'installer n'importe où où vous avez au moins 300MO d'espace disque
 disponible.
 
 ![install-dir](resources/install-windows/setup-02-install-dir.png)
 
-La 3e étape vous demande quels sont les *composants additionnels* que vous
+---
+
+La **3e étape** vous demande quels sont les *composants additionnels* que vous
 voulez installer en plus de git.
+
+![extra-components](resources/install-windows/setup-03-extra-components.png)
 
 * Additional icons on the desktop
 
@@ -119,26 +126,31 @@ voulez installer en plus de git.
   Cochez cette case si vous savez ce qu'est scalar et que vous comptez
   l'utiliser. Nous ne savons pas ce que c'est.
 
-![extra-components](resources/install-windows/setup-03-extra-components.png)
+---
 
-La 4e étape vous demande si vous voulez ajouter des raccourcis dans le menu
+La **4e étape** vous demande si vous voulez ajouter des raccourcis dans le menu
 démarrer et sous quel nom. Vous pouvez simplement passer à l'étape suivante
 sans rien changer.
 
 ![start-menu](resources/install-windows/setup-04-start-menu.png)
 
-La 5e étape vous demande de choisir votre éditeur de texte préféré. À chaque
-fois que vous devrez écrire un message de commit (en moyenne 10x par jour) cet
-éditeur de texte s'ouvrira et vous pourrez écrire votre message dedans.
+---
+
+La **5e étape** vous demande de choisir votre éditeur de texte préféré. À
+chaque fois que vous devrez écrire un message de commit (en moyenne 10x par
+jour) cet éditeur de texte s'ouvrira et vous pourrez écrire votre message
+dedans.
 
 Quelques éditeurs (nano, vim) viennent pré-installés avec Git. Pour les autres
 éditeurs, git utilisera celui qui est installé sur votre système.
 
 ![editor](resources/install-windows/setup-05-editor.png)
 
-La 6e étape vous demande si vous préférez utiliser le nom de branche pas défaut
-de git (qui est, en 2022, `master`) ou bien si vous souhaiter utiliser un autre
-nom de branche par défaut.
+---
+
+La **6e étape** vous demande si vous préférez utiliser le nom de branche pas
+défaut de git (qui est, en 2022, `master`) ou bien si vous souhaiter utiliser
+un autre nom de branche par défaut.
 
 Nous vous conseillons de cocher la seconde option et d'y entrer le nom `main`
 tout en minuscule. Il s'agit du nom de branche par défaut pour les nouveaux
@@ -146,7 +158,9 @@ projets créés sur github (qui elle n'est pas configurable).
 
 ![main-branche](resources/install-windows/setup-06-main-branche.png)
 
-La 7e étape vous demande si vous voulez
+---
+
+La **7e étape** vous demande si vous voulez :
 
 1. Rendre git utilisable uniquement dans le *Git Bash*
 2. Rendre git utilisable à la fois dans le *Git Bash* ainsi que dans les autres
@@ -160,6 +174,8 @@ de si vous voulez (2e option) ou non (1e option) profiter d'une intégration à
 git dans votre éditeur de texte.
 
 ![cygwin](resources/install-windows/setup-07-cygwin.png)
+
+---
 
 <!--TODO steps 8 -> 15 -->
 
