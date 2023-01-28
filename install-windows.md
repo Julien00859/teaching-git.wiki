@@ -10,6 +10,8 @@ configuration de votre compte github. Assurez vous entre autre d'avoir
 correctement configuré vos adresses emails, autant votre adresse personnelle
 que celle liée à votre compte ephec.
 
+Prévoyez au minimum une trentaine de minutes pour suivre ce tutoriel.
+
 ## Introduction
 
 L'installation de git sur Windows ressemble à l'installation de n'importe quel
@@ -24,8 +26,10 @@ entre les programmes conçus pour POSIX et Windows. Vous serez aussi invité à
 installer le *Git bash*, un terminal prévu pour lancer des programmes en
 utilisant cette couche de compatibilité.
 
-L'installation et la configuration étant longue et compliquée, prévoyez une
-vingtaine de minutes pour comprendre chaque étape de l'installation.
+Le programmation d'installation de Git sur Windows comporte 15 écrans où vous
+serez invité à faire des choix. Nous pouvons regretter que ce programme
+d'installation n'est pas plus simple mais c'est malheureusement le prix à payer
+pour faire fonctionner correctement un logiciel prévu pour Linux sur Windows.
 
 ## Installation
 
@@ -177,12 +181,96 @@ git dans votre éditeur de texte.
 
 ---
 
-<!--TODO steps 8 -> 15 -->
+La **8e étape** vous demande si vous voulez installer un client SSH en même temps que git ou bien si vous voulez utiliser un client SSH déjà présent sur votre machine.
+
+Lorsque vous ferez des opérations comme pull et push, vous pourrez soit utiliser HTTPS ou bien SSH. En utilisant SSH vous pourrez utiliser votre pair de clé publique/privé pour vous authentifier sur github. Depuis Windows 10, Microsoft inclus un client SSH au sain de Windows.
+
+Si vous n'êtes pas sur d'avoir un client SSH installé, cochez la première case. Dans le cas contraire, et si vous voulez réutiliser la configuration de ce client pour git, vous pouvez cocher la seconde.
+
+N'importe lequel des deux fonctionnera.
+
+![openssh](resources/install-windows/setup-08-openssh.png)
+
+---
+
+La **9e étape** est similaire à la précédente. Dans ce cas-ci pour les connexions HTTPS. Pour qu'une connexion HTTPS puisse s'établir, il faut pouvoir vérifier le certificats reçu par le site. Dans ce cas-ci, il faut que git puisse vérifier le certificats de github.com.
+
+Une liste de certificat "de confiance" doit être utilisé par git pour vérifier l'authenticité des sites. On vous demande ici si vous voulez installer une liste en plus ou si vous voulez utiliser les certificats contenus dans Windows.
+
+N'importe lequel des deux fonctionnera.
+
+![tls](resources/install-windows/setup-09-tls.png)
+
+---
+
+La **10e étape** est importante. Elle permet de réglé un problème de compatibilité entre Windows et Linux.
+
+Sur Windows lorsque vous sauvegardez un fichier texte, Windows utilisera 2 caractères pour marquer le retour à la ligne: \r\n.
+
+Sur Linux/MacOS lorsque vous sauvegardez un fichier texte, Linux/MacOS n'utilisera qu'un seul caractère pour marquer le retour à la ligne: \n.
+
+Git propose une configuration pour automatiquement traduire \r\n vers \n lorsque vous sauvegardez votre travail et inversement traduire \n vers \r\n lorsque vous ouvrez les fichiers.
+
+Nous vous recommandons vivement d'utiliser cette configuration (appelé `core.autocrlf`) car elle vous permet de travailler avec tout le monde, qu'importe votre système d'exploitation.
+
+![line-ending](resources/install-windows/setup-10-line-ending.png)
+
+---
+
+La **11e étape** vous demande si vous voulez installer un terminal plus moderne que le `cmd` de Windows.
+
+Les auteurs utilisent le nouveau terminal de Windows 10 et n'ont donc pas de recommandation à faire quant au choix présenté ici.
+
+N'importe lequel des deux fonctionnera.
+
+![git-bash](resources/install-windows/setup-11-git-bash.png)
+
+---
+
+La **12e étape** vous demande quelle stratégie de fusion de branche vous voulez utiliser par défaut avec la commande `git pull`. Nous apprendrons plus tard dans le cours quels sont les différences entre `fast-forward`, `merge` et `rebase`. DPar soucis de cohérence avec ceux qui ont installé sur leur machine Linux ou MacOS, nous vous conseillons de laisser la méthode par défaut, c'est à dire `fast-forward or merge`
+
+![git-pull](resources/install-windows/setup-12-git-pull.png)
+
+---
+
+La **13e étape** vous demande si vous voulez que git retienne vos informations de compte (login + mot de passe/passphrase) afin de ne pas systématiquement vous demander de ré-entrer votre mot de passe ou votre passphrase lorsque vous aller pull et push.
+
+Si vous voulez que git se rappelle de votre compte, vous devez cocher la première case et installer le "Git Credential Manager". C'est le programme qui est responsable de revenir vos credentials.
+
+Si vous préférez plutôt entrer vos informations à chaque fois, vous pouvez cocher la seconde case et ne rien installer en plus.
+
+![credentials](resources/install-windows/setup-13-credentials.png)
+
+---
+
+Les **14e** et **15e étapes** sont des options supplémentaires. Sur les quatre options au total, nous vous recommandons de n'activer que la toute première, c'est-à-dire "Enable file system caching".
+
+Nous laissons désactivé la seconde option qui concerne les liens symboliques. Ce type de lien n'est pas bien supporté sur Windows et nous recommandons de ne pas les utiliser. Nous recommandons aussi à ceux qui utilisent Linux/MacOS de ne pas les utiliser non plus par soucis de compatibilité avec Windows.
+
+![extra-options](resources/install-windows/setup-14-extra-options.png)
+
+![experimental-options](resources/install-windows/setup-15-experimental-options.png)
+
+---
+
+Une fois tous vos choix faits, vous pouvez lancer l'installation. Gardez en
+tête que la plupart des options ne sont pas tellement importantes et que vous
+devriez pouvoir utiliser git qu'importe la majorité de vos choix.
 
 ## Configuration
 
-On pourrait croire qu'en 19 étapes, tout serait configuré mais non. Il vous
-reste encore à configurer votre nom+prénom ainsi que votre adresse email pour
-correctement vous synchroniser avec votre utilisateur Github. Cette étape est 
-commune avec le [tutoriel pour Linux et MacOS](install-linux-macos), pensez 
-simplement à ouvrir *Git Bash* lorsqu'il vous est demandé d'ouvrir un terminal.
+Au bout du programme d'installation, il reste encore quelques éléments à
+configurer comme par exemple votre nom et email pour la synchronisation avec
+Github.
+
+> Dorénavant, lorsque nous vous demanderons d'ouvrir un terminal, nous vous
+> demandons en fait d'ouvrir *Git Bash* ou un quelconque terminal où il vous
+> est possible d'utiliser git.
+
+Ouvrez un terminal et suivez les mêmes instructions que dans le tutoriel sur
+la [configuration de git dans Linux et MacOS](config). Gardez en tête qu'il ne
+vous est plus nécessaire de configure l'éditeur `core.editor` puisque cette
+étape a déjà été faite lors de l'installation.
+
+
+[config]: install-linux-macos#configuration
