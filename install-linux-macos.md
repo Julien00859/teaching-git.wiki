@@ -20,6 +20,16 @@ Vous pouvez vérifier que le logiciel est correctement installé au moyen de la 
 	$ git --version
 	git version 2.25.1
 
+Une fois git installé, vous pouvez installer le "Git Credential Manager", il s'agit d'un logiciel qui gère des modes de connexions avancés pour HTTPS comme par exemple la connexion à multiples facteurs (2FA/MFA). Ce logiciel est nécessaire pour se connecter en HTTPS sur Github. Vous pouvez utiliser des [clés SSH](guide-ssh) si vous préférer ne pas installer ce logiciel.
+
+*Ce tutoriel part du principe que vous utilisez Debian/Ubuntu et que [seahorse "Password and Keys"](https://wiki.gnome.org/Apps/Seahorse) est installé, si vous utilisez autre chose, référez-vous au [README](https://github.com/GitCredentialManager/git-credential-manager/blob/release/docs/install.md#linux) du projet.*
+
+Le logiciel est maintenu par Microsoft, rendez vous sur la page des [releases](https://github.com/GitCredentialManager/git-credential-manager/releases/latest) du projet et télécharger le fichier `.deb`. Rendez-vous ensuite au moyen d'un terminal dans le répertoire où vous avez télécharger le programme et entrez les commandes suivantes:
+
+	$ git config --global credential.credentialStore secretservice  # seahorse
+	# dpkg -i gcm-linux_*.deb
+	$ git-credential-manager configure
+
 Lorsque git est correctement installé, félicitation, vous pouvez passer à la [configuration](#configuration).
 
 ## Installation de git sur MacOS
@@ -34,6 +44,13 @@ Vous pouvez vérifier que le logiciel est correctement installé au moyen de la 
 
 	$ git --version
 	git version 2.30.1
+
+Une fois git installé, vous pouvez installer le "Git Credential Manager", il s'agit d'un logiciel qui gère des modes de connexions avancés pour HTTPS comme par exemple la connexion à multiples facteurs (2FA/MFA). Ce logiciel est nécessaire pour se connecter en HTTPS sur Github. Vous pouvez utiliser des [clés SSH](guide-ssh) si vous préférer ne pas installer ce logiciel.
+
+Le logiciel est maintenu par Microsoft, vous pouvez l'installer au moyen des deux commandes suivantes:
+
+	$ brew tap microsoft/git
+	$ brew install --cask git-credential-manager-core
 
 Lorsque git est correctement installé, félicitation, vous pouvez passer à la [configuration](#configuration).
 
