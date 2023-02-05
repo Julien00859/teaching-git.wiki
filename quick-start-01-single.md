@@ -234,7 +234,43 @@ Vous pouvez [visualiser](#visualisation-des-changements-sur-github) les changeme
 
 ## Manipulation du projet avec Github Desktop
 
-<!-- TODO -->
+### Téléchargement du projet (desktop)
+
+#### Clone (desktop)
+
+Ouvrez Github Desktop et cliquez sur "Clone repository..." dans le menu "File" dans le coin supérieur gauche. Un formulaire s'ouvre qui vous invite à préciser quel projet cloner depuis votre compte Github et où vous voulez que le dossier soit créé sur votre ordinateur.
+
+![desktop-clone](resources/quick-start/desktop-01-clone.png)
+
+Une fois le projet téléchargé vous devriez atterrir sur la page d'accueil de Github Desktop qui ne devrait montrer aucun changement en cours. Vous devriez aussi pouvoir ouvrir le dossier contenant votre projet dans votre explorateur de fichier.
+
+![desktop-explorer](resources/quick-start/desktop-02-explorer.png)
+
+#### Config (desktop)
+
+Lors de la création de votre compte github, nous vous avions invité à configurer plusieurs adresses emails, votre adresse personnelle ainsi que votre adresse Ephec. Comme nous commençons un projet dans le cadre des cours, nous allons configurer Github Desktop pour qu'il utilise votre adresse Ephec dans ce projet.
+
+Cliquez sur "Repository settings..." dans l'onglet Repository, un formulaire s'ouvre, allez dans le menu "Git config". Vérifiez que votre configuration globale est correcte et corrigez la au besoin (elle doit utiliser votre adresse email personnelle). Modifier ensuite la configuration pour utiliser une configuration locale et modifiez votre adresse email pour mettre votre adresse Ephec.
+
+![desktop-config](resources/quick-start/desktop-03-config.png)
+
+### Cycle add/commit/push (desktop)
+
+Vous pouvez ouvrir le fichier `README.md` avec votre éditeur de texte préféré et le modifier pour rajouter une ligne. Ce que vous allez écrire n'a pas d'importance, vous pouvez vous contenter d'écrire "Bonjour". Le but ici est de faire des modification, de constater ces modifications, de créer un commit et de l'envoyer sur Github.
+
+![desktop-clone](resources/quick-start/subl-01-bonjour.png)
+
+Une fois ces modifications faites et enregistrées dans votre éditeur de texte, vous pouvez revenir dans Github Desktop, l'application devrait constater vos modifications.
+
+L'application se découpe en 3 espaces. Le premier qui occupe l'espace à droite (en brun sur le screenshot) affiche l'ensemble des modifications qui ont été apportés aux différents fichiers depuis le dernier commit. On retrouve dans cette espace qu'on appelle la "diff" (pour la commande `git diff` qui affiche la même chose en ligne de commande) les modifications qu'on a apporté au README. Dans le second espace en haut à gauche (en vert sur le screenshot) on retrouve la liste des fichiers qui ont été modifié. Vous pouvez cocher les fichiers que vous souhaitez préparer pour le prochain commit. Dans le dernier espace en bas à gauche (en rose sur le screenshot) vous pouvez créer un nouveau commit sur base des modifications que vous avez sélectionnées.
+
+Cochez le fichier README.md pour le préparer dans le commit et créez un commit avec un titre uniquement. Nous verrons dans la suite du cours comment écrire de bons messages de commit. Pour le moment, un titre unique suffira.
+
+![desktop-dirty](resources/quick-start/subl-04-dirty.png)
+
+Une fois le commit créé vous pouvez vous déplacer dans l'onglet "History" en haut à gauche et sélectionner le commit que vous venez de créer. La partie à gauche (en vert sur le screenshot) où vous venez de sélectionner le commit s'appelle l'historique ou encore le "log" (pour la commande `git log` qui affiche la même chose). La partie à droite (en bleu sur le screenshot) contient votre commit, le titre du commit, le message de commit (absent dans le cas présent), l'auteur, le hash du commit (`daaec07` sur le screenshot) ainsi que la liste des fichiés modifiés et les modifications apportées à chaque fichier.
+
+Vous pouvez ensuite cliquer sur le bouton "Push origin" dans le coin supérieur droit de votre écran pour vous synchroniser avec Github.
 
 ## Visualisation des changements sur Github
 
