@@ -4,6 +4,7 @@ Installation
 * [Windows](install-windows)
 * [Linux/MacOS](install-linux-macos)
 
-Guides
+Démarrage
 
-* [Premier projet](quick-start)
+* [Premier Projet](quick-start-01-single)
+* [Collaboration](quick-start-02-collab)
