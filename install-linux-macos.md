@@ -96,3 +96,9 @@ Si vous désirez utiliser un autre éditeur, par exemple `nano`, vous pouvez cha
 Vous pouvez vérifier que le changement a été bel et bien effectué en exécutant la commande précédente.
 
 Attention que tous les éditeurs de sont pas forcément aussi simple à configurer que `vim` et `nano`. Si vous voulez utiliser un autre éditeur, par exemple VSCode, prenez le temps de chercher en ligne comment faire : <https://www.google.com/search?q=git+core+editor+vscode>
+
+### Stratégie de fusion de branches par défaut.
+
+Nous verrons plus tard comment mettre en commun du travail effectué par plusieurs personnes. Nous verrons aussi qu'il existe différentes stratégies possibles comme *merge*, *rebase* et *fast-forward*. Par soucis de cohérence avec les anciennes versions de git, nous choisissons la stratégie *merge* comme stratégie par défaut. Nous changerons cette option plus tard pour utiliser la stratégie *fast-forward* quand nous aurons étudier les différences entre ces stratégies.
+
+	$ git config --global pull.rebase false
