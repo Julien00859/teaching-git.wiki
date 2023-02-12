@@ -163,6 +163,8 @@ Le 1e dont le hash commence par `0efccf0` a été fait par "Julien Castiaux" ave
 
 Le 2e dont le hash commence par `ce55515` a été fait par "Julien Castiaux" avec l'email "j.castiaux@ephec.be" l'après-midi du 5 février 2023. Le message de commit est celui que nous avons tapé plus tôt "doc(README): greet new users" et c'est le dernier commit connu de cet ordinateur `(main)`.
 
+Précisons que pour calculer le hash des commits, git utilise le nom et l'email de auteur ainsi la date et l'heure. De ce fait vous devriez avoir des hash différents. Il n'y a aucun problème à cela.
+
 Comme la commande `git status` nous l'a rapporté, il y a bien un commit en plus sur notre branche `main` par rapport à la branche `main` telle que connue de Github.
     
     ~/Ephec/sandbox$ git show ce55515
