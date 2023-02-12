@@ -4,7 +4,7 @@ Ce tutoriel vous accompagne dans la création d'un projet sur Github et vous exp
 
 Ce tutoriel n'explique pas comment collaborer à plusieurs sur un même projet ou bien seul depuis plusieurs ordinateurs. Ces thématiques sont abordées dans le prochain [tutoriel](quick-start-02-collab).
 
-Vous devez avoir un compte [Github](install-github), installé et configuré git ([Windows](install-windows)/[Linux/MacOS](install-linux-macos)). Si vous préférer ne pas utiliser la ligne de commande, assurez-vous d'avoir installer [Github Desktop](install-desktop).
+Vous devez avoir un compte [Github](install-github), installé et configuré git ([Windows](install-windows)/[Linux/MacOS](install-linux-macos)). Si vous préférer ne pas utiliser la ligne de commande, assurez-vous d'avoir installé [Github Desktop](install-desktop).
 
 ## Création d'un projet sur Github
 
