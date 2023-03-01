@@ -403,3 +403,19 @@ Nous sommes maintenant dans une situation où tous les commits présents sur Git
     Fast-forward
      README.md | 2 +-
      1 file changed, 1 insertion(+), 1 deletion(-)
+
+## Aller plus loin
+
+Cette méthode de travail, tout sur une seule branche, s'appelle dans la littérature *[centralized workflow]* et fonctionne bien pour les très petites équipes (maximum 3 personnes) ou bien pour initialiser un projet avant de bifurquer pour la *feature-branch workflow*.
+
+L'avantage principale de cette méthodologie est de pouvoir rapidement collaborer sans trop se prendre la tête tout en profitant de Github pour facilement visualiser/partager son code.
+
+Les désavantages sont par contre nombreux :
+
+* Il n'est pas possible de travailler sur plusieurs choses à la fois sur un même PC. (ou bien vous devez cloner plusieurs fois)
+* Il n'y a pas moyen de commencer à travailler sur une nouvelle fonctionnalité sur un PC et de la continuer sur un autre PC. (ou bien vous devez envoyer des commits incomplet)
+* Il n'y a pas moyen de demander à ses collègues de *review* notre travail avant de l'envoyer sur Github. (ou bien vos collègues doivent venir voir votre code sur votre ordinateur)
+* Il n'y a pas moyen d'empêcher des commits disfonctionnels (des commits qui contiennent des bugs révélés par les tests automatiques) d'être push sur Github. (à moins que tout le monde a configuré des *pre-push hooks*)
+* Il y a prolifération de merge commits dans l'historique ce qui le rend illisible. (à moins que tout le monde fassent des *rebase* à la place de *merge* i.e. `git pull --rebase`)
+
+[centralized workflow]: https://www.atlassian.com/git/tutorials/comparing-workflows#centralized-workflow
